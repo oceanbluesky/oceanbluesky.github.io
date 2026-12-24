@@ -1,97 +1,65 @@
-- title: General Information
+- title: Contact
   type: map
   contents:
-    - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
-
-- title: Education
-  type: time_table
-  contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
+    - name: Name
+      value: Eric Machmer
+    - name: Role
+      value: Optimus Remanufacturing Process Technician, Tesla (Fremont, CA)
+    - name: Location
+      value: Brookdale, California
+    - name: Email
+      value: <a href="mailto:emachmer@Tesla.com">emachmer@Tesla.com</a>
+    - name: GitHub
+      value: <a href="https://github.com/oceanbluesky">github.com/oceanbluesky</a>
+    - name: LinkedIn
+      value: <a href="https://www.linkedin.com/in/ericmachmer">linkedin.com/in/ericmachmer</a>
 
 - title: Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
+    - title: Optimus Remanufacturing Process Technician
+      institution: Tesla, Fremont, CA
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
+- title: Education & Training
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: B.A., Philosophy / Political Science
+      institution: Allegheny College
+    - title: Rhetoric & Creative Writing
+      institution: University of California, Berkeley
+    - title: Tesla START Manufacturing (graduate)
+      institution: Tesla
+    - title: Advanced Project Management
+      institution: California Institute of Technology (Caltech)
 
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
-
-- title: Other Interests
+- title: Certifications
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - ASQ Six Sigma Black Belt
+    - ASQ Certified Quality Engineer (CQE)
+    - PMI Project Management Professional (PMP)
+    - PMI Agile Certified Practitioner (PMI-ACP)
+    - Certified SOLIDWORKS Professional (CSWP); pursuing Certified SOLIDWORKS Expert (CSWE)
+    - ASME Y14.5 Geometric Dimensioning and Tolerancing Professional (GDTP) Senior — in preparation
+
+- title: Skills
+  type: list
+  contents:
+    - <u>Mechanical design:</u> CAD, SOLIDWORKS, GD&amp;T, DFM / DFA, 3D printing
+    - <u>Process &amp; quality:</u> Process engineering, Six Sigma, statistical quality
+    - <u>Mechatronics &amp; controls:</u> Arduino, Siemens PLC, ROS 2
+    - <u>Project management:</u> PMP, Agile (PMI-ACP)
+
+- title: Projects
+  type: time_table
+  contents:
+    - title: <a href="/projects/1_star_wings/">Star Wings</a>
+      institution: Optimus microgravity maneuvering unit / cold-jet backpack for Starship LEO
+    - title: <a href="/projects/2_lunar_mass_driver/">Lunar Mass Driver / Rail Gun Prototypes</a>
+      institution: Electromagnetic lunar launch prototypes built with SOLIDWORKS, Siemens PLC and ROS 2
+    - title: <a href="/projects/3_laptop_cover/">3D-Printed Laptop Cover Concept</a>
+      institution: Custom 3D-printed laptop cover featuring lunar mass driver and Tesla Optimus motifs
+    - title: <a href="/projects/4_lunar_boot/">Lunar Boot Design for Optimus</a>
+      institution: Lunar surface boot / footwear mechanical design concept for Tesla Optimus
+    - title: <a href="/projects/5_arduino_pir_motor/">Arduino PIR Motor Circuit</a>
+      institution: Mechatronics project using a PIR sensor to trigger a motor via direct register manipulation
