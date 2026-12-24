@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Optimus Remanufacturing Process Technician at Tesla (Fremont, CA) &middot; Mechanical Designer &middot; Brookdale, California
+subtitle: Optimus Engineering Technician &middot; Designer
 
 selected_papers: false # no publications to feature
 social: true # includes social icons at the bottom of the page
@@ -18,7 +18,7 @@ latest_posts:
   limit: 3
 ---
 
-I'm **Eric Machmer**, a <strong>Tesla Optimus Remanufacturing Process Technician</strong> in Fremont, California, and an advanced **CAD and mechanical designer**. I'm based in Brookdale, California.
+I'm **Eric Machmer**, an **Optimus Engineering Technician** and **Designer**.
 
 My background spans the liberal arts and engineering: I earned a B.A. in Philosophy and Political Science from Allegheny College and studied Rhetoric & Creative Writing at UC Berkeley. I later graduated from Tesla START Manufacturing and completed Caltech's Advanced Project Management program. That mix sharpens my technical communication, from clear drawings and documentation to explaining design intent to the people who build it.
 
