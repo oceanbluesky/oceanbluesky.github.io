@@ -6,6 +6,12 @@ description: Selected mechanical design, space hardware and mechatronics project
 nav: true
 nav_order: 1
 horizontal: false
+_styles: >
+  .post-header .post-title {
+    font-weight: 700;
+    color: #000000;
+    text-transform: uppercase;
+  }
 ---
 
 <!-- pages/projects.md -->
