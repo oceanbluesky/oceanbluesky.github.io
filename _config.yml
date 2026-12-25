@@ -8,7 +8,7 @@ middle_name:
 last_name: Machmer
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Eric Machmer — Optimus Remanufacturing Process Technician at Tesla and mechanical designer, based in Brookdale, California.
+  Eric Machmer — Optimus Engineering Technician and Designer.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
